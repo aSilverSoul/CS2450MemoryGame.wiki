@@ -1,0 +1,47 @@
+CS2450
+Android App – Concentration
+Develop an Android application that allows users to play a game similar to concentration. The
+game will display a set of tiles on the screen. Each tile has a blank side and a side containing a
+word. Each word appears exactly twice in the tiles. Users turn over two tiles and if a match is
+found, the tiles remain displayed. If a match is not found, users click a Try Again button to turn
+them back over. The game will display a score, but the score will not persist between games.
+Users should be able to set the number of tiles displayed to an even number between 4 and 20,
+start a new game, and end a game showing the answers. You can hard-code the list of 10 words
+in the program. The view of the tiles should change when the device is rotated.
+Add the ability to save game scores to a file
+and read the file to display the top three
+scores. Users should be prompted for their
+name using a dialog box. The user name
+should be stored along with the score.
+Scoring should be done in the following
+manner: for every correct pair flipped over, 2
+pts are given. For every incorrect pair flipped
+over, 1 pt is taken away. The score should
+never be below 0. High scores should be kept
+for each type of game possible (4 card game,
+6 card game, 8 card game, etc…)
+You will also add background music to the
+game. The user should be able to turn off and
+turn on the music.
+Your submission will be evaluated against the following criteria:
+ Functional tests:
+o Users can enter the number of tiles to be displayed.
+o The correct number of blank tiles display.
+o When users click a tile, the word appears.
+o When the user clicks the Try Again button, if the tiles do not match, they turn over.
+o The layout should change on rotation, but the state of the game should be maintained.
+o Users should be able to:
+ Start a new game.
+ End a game and show the answers.
+o Users can play and stop music.
+o Rotation does not cause music to stop.
+o Users are prompted for a name at the completion of a game.
+o Scores and usernames are read from and saved to a file.
+o Users can perform ancestral navigation using an Up button.
+ Code uses Android best practices.
+ Code is documented.
+ The layouts of application are correct and visually pleasing in devices of multiple configurations.
+ All labels are spelled correctly and the font is readable.
+What to submit:
+Submit a compressed file of the android project folder with all appropriate files created by android studio to
+BlackBoard.
